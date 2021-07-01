@@ -28,7 +28,8 @@ git clone https://github.com/MasterVexillen/Ot2Rec.git
    conda install --file requirements.txt
    ```
    (NB. the first line is required as some of the packages are only available via conda-forge)
-5. Install Ot2Rec
+5. Go to the Ot2Rec folder and install Ot2Rec
    ```
+   cd /path/to/Ot2Rec/
    python setup.py develop
    ```
