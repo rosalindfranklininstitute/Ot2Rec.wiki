@@ -10,6 +10,7 @@ Initially built with the principle of least privilege, Ot2Rec works as a wrapper
 - GPU operations enabled in stages where possible
 - Highly modularised API
 - Software architecture supports internal and serialised metadata
+- Input parameters automatically updated upon running
 - Supports multiple data formats (TIFFs / MRCs)
 - Easy integration of new plugins
 
