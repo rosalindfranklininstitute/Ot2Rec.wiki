@@ -45,3 +45,9 @@ image_stack_field: 1
 image_tiltangle_field: 3
 source_TIFF: true
 ```
+Here, `TS_folder_prefix` is the _common_ prefix of the folders holding the raw images. For instance, if the folders for the tilt-series are named `TS_01`, `TS_02` etc., then `TS_folder_prefix` = 'TS_'.
+
+The `image_stack_field` and `image_tiltangle_field` parameters tell the program where to find the _tilt-series number_ and the _tilt angles_ from the image file names. For example, if an image in tilt series 1 (taken at the sample tilt angle -60 degrees) has the file name `TS_01_0001_-60.0.tif`, with `01` being the tilt series index, `0001` the index of image in the stack, and `-60.0` the tilt angle, then `image_stack_field` = 1 and `image_tiltangle_field` = 3.  
+**(Note: the field numbers obey the Python indexing rule, where the first field has index 0.)**  
+
+Lastly, the `source_TIFF` parameter tells the program whether the raw images are in the TIFF format or not. If set to `false`, the program automatically assumes the images are MRCs.
