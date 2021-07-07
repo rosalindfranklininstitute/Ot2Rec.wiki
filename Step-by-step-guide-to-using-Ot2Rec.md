@@ -51,3 +51,13 @@ The `image_stack_field` and `image_tiltangle_field` parameters tell the program 
 **(Note: the field numbers obey the Python indexing rule, where the first field has index 0.)**  
 
 Lastly, the `source_TIFF` parameter tells the program whether the raw images are in the TIFF format or not. If set to `false`, the program automatically assumes the images are MRCs.
+
+
+***
+
+Now that the project master config file has been set up, the next step will be to collect the raw images and compile a master metadata for the entire project. To do this, simply use the command
+```
+o2r.get_master project
+```
+and you should get a `project_master_md.yaml` file.  
+**(Warning: This file contains information (raw path, tilt series number, sample tilt angle) about the collected images and should _not_ be altered manually.)**
