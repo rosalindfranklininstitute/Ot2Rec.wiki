@@ -15,6 +15,7 @@ The basic format of the commands with which Ot2Rec functions are called is
 o2r.TASK.<operation> project_name
 ```
 where the `TASK` parameter is one of the following
+
 TASK | Description
 ---- | -----------
 new | Initialising a new project
