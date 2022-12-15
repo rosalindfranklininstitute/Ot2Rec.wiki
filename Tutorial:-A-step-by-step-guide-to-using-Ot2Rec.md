@@ -1,3 +1,5 @@
+**Edit 15/12/22: This page is now deprecated**
+
 In this document, we will go through the processes of Ot2Rec step-by-step together using some sample data in the `Ot2Rec/demo` folder.
 
 # 0. Overview of functionality
