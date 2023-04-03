@@ -32,7 +32,7 @@ The fields to be filled in are:
 - Source folder: path to where your micrographs are stored.
 - Mdocs folder: path to where your mdocs are stored.
 - Image file extension: tiff, mrc, or eer.
-- Stack index field #: Index of the field after project name in your filename that describes the stack number. e.g., if your images are in the format Position_*stacknumber*_*tiltimage*_*tiltangle*.mrc, then your stack index field # is 0.
+- Stack index field #: Index of the field after project name in your filename that describes the stack number. e.g., if your images are in the format `Position_stacknumber_tiltimage_tiltangle.mrc`, then your stack index field # is 0.
 - Image index field #: Index of the field after project name in your filename that describes the image number within the tilt series. Following the previous example, your image index field is 1.
 - Tilt angle field #: Index of the field after project name in your filename that describes the tilt angle. Following the previous example, your tilt angle field is 2.
 - Lamella thickness: Estimated lamella thickness in nm, this estimates the `VolZ` parameter in AreTomo, taking pixel size into account. This parameter controls the z-size of the reconstructed tomogram.
