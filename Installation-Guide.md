@@ -1,8 +1,9 @@
 # Software requirements (external prerequisites)
-* CUDA
+* CUDA 11.3.1
 * Motioncor2
 * ctffind
 * IMOD
+* AreTomo
 * miniconda
 
 # Obtaining Ot2Rec
