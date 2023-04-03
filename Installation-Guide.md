@@ -25,15 +25,12 @@ git clone https://github.com/MasterVexillen/Ot2Rec.git
    conda activate o2r
    ```
 
-4. Install the prerequisite Python packages
-   ```
-   conda config --add channels conda-forge
-   conda install --file requirements.txt
-   ```
-   (NB. the first line is required as some of the packages are only available via conda-forge)
-
-5. Go to the Ot2Rec folder and install Ot2Rec
+4. Go to the Ot2Rec folder and install Ot2Rec
    ```
    cd /path/to/Ot2Rec/
-   python setup.py develop
+   pip install -e .
    ```
+
+Note that you will need to have a separate installation of the different plugins you'd like to use, e.g., IMOD or AreTomo.
+
+(RFI Users: use `module load ...` to load the plugins, e.g., `module load imod`.
