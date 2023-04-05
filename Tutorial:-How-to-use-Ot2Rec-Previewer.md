@@ -2,16 +2,12 @@
 
 If you have your own installation of Ot2Rec (see [install guide](https://github.com/rosalindfranklininstitute/Ot2Rec/wiki/Installation-Guide)), you can skip this section.
 
-On Guacamole,
+On Guacamole (any virtual machine which has access to the `/ceph/groups/structbio/` folder),
 
 1. Open a terminal
-2. Navigate to the group Ot2Rec installation
+2. Launch the Ot2Rec loading script. This activate the Ot2Rec conda environment and module loads all the relevant plugins.
 ```
-cd /ceph/groups/structbio/Ot2Rec
-```
-3. Launch the Ot2Rec loading script. This activate the Ot2Rec conda environment and module loads all the relevant plugins.
-```
-source load_ot2rec.sh
+source /ceph/groups/structbio/Ot2Rec/load_ot2rec.sh
 ```
 
 ## Using Ot2Rec Previewer
