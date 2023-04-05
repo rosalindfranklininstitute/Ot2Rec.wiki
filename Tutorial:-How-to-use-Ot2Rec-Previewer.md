@@ -21,6 +21,8 @@ To run Ot2Rec Previewer, in the same terminal as before,
 ```
 o2r.previewer
 ```
+Note to RFI users:
+If you use the above method to load Ot2Rec, there may be a slight delay of GUI appearance due to the conda environment being held in a network (remote) drive.
 
 The fields to be filled in are:
 
